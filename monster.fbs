@@ -1,0 +1,14 @@
+table Monster {
+  name:string;
+  health:int;
+  mp:int;
+  level:int;
+  weapon:Weapon;
+}
+
+struct Weapon {
+	atk:float;
+	durability:float;
+}
+
+root_type Monster;
